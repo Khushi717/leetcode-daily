@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Khushi717/leetcode-daily/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Khushi717/leetcode-daily/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Khushi717/leetcode-daily/tree/master/0018-4sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Khushi717/leetcode-daily/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Khushi717/leetcode-daily/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Khushi717/leetcode-daily/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Khushi717/leetcode-daily/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Khushi717/leetcode-daily/tree/master/0680-valid-palindrome-ii) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Khushi717/leetcode-daily/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Khushi717/leetcode-daily/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Khushi717/leetcode-daily/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Khushi717/leetcode-daily/tree/master/0018-4sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Khushi717/leetcode-daily/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
