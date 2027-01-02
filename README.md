@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/Khushi717/leetcode-daily/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Khushi717/leetcode-daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Khushi717/leetcode-daily/tree/master/0278-first-bad-version) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Khushi717/leetcode-daily/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Khushi717/leetcode-daily/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
@@ -251,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Khushi717/leetcode-daily/tree/master/0881-boats-to-save-people) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Khushi717/leetcode-daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
